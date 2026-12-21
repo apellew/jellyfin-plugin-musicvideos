@@ -36,6 +36,8 @@ loads them in full to run the tests, which ships nothing.
 | Jellyfin.Model | 12.4.0 | GPL-3.0-only | https://github.com/jellyfin/jellyfin | As above |
 | Jellyfin.Common, Jellyfin.Data, Jellyfin.Extensions, Jellyfin.Naming, Jellyfin.MediaEncoding.Keyframes (pulled in by the two above) | 12.4.0 | GPL-3.0-only | https://github.com/jellyfin/jellyfin | As above |
 | Microsoft.Extensions.* (pulled in by Jellyfin.Controller) | 10.0.x | MIT | https://github.com/dotnet/runtime | Nothing, since nothing is shipped. Part of the .NET runtime the server already carries |
+| Jellyfin.Database.Implementations (pulled in by Jellyfin.Controller) | 12.4.0 | GPL-3.0-only | https://github.com/jellyfin/jellyfin | As for Jellyfin.Controller |
+| Microsoft.AspNetCore.App (a framework reference, for the settings page's small API) | 10.0.x | MIT | https://github.com/dotnet/aspnetcore | Nothing, since nothing is shipped. Part of the ASP.NET Core runtime the server runs on |
 
 ## Test-only, never shipped
 
