@@ -1,3 +1,5 @@
+<img src="images/icon-256.png" alt="" width="128" align="right">
+
 # Music Video Metadata for Jellyfin
 
 A Jellyfin metadata plugin for **music videos**. Jellyfin has no metadata fetcher

@@ -6,6 +6,7 @@
     "overview": "Metadata for music videos",
     "owner": "apellew",
     "category": "Metadata",
-    "versions": []
+    "versions": [],
+    "imageUrl": "https://raw.githubusercontent.com/apellew/jellyfin-plugin-musicvideos/main/images/icon-512.png"
   }
 ]
