@@ -73,7 +73,8 @@ def setup():
         "LocalMetadataReaderOrder": ["Nfo"],
         "EnableRealtimeMonitor": False,
         "TypeOptions": [{"Type": "MusicVideo", "MetadataFetchers": [] if os.environ.get("JF_FETCHER") == "off" else ["Music Video Metadata"],
-                         "MetadataFetcherOrder": ["Music Video Metadata"], "ImageFetchers": []}],
+                         "MetadataFetcherOrder": ["Music Video Metadata"],
+                         "ImageFetchers": [] if os.environ.get("JF_FETCHER") == "off" else ["TheAudioDB (Music Video Metadata)"]}],
         "PathInfos": [{"Path": "/media/mv"}]}}
     q = urllib.parse.urlencode({"name": "Music Videos", "collectionType": "musicvideos", "refreshLibrary": "false"})
     call("POST", "/Library/VirtualFolders?" + q, opts, t)
@@ -138,6 +139,7 @@ def fetcher(on):
     for to in opts.get("TypeOptions", []):
         if to["Type"] == "MusicVideo":
             to["MetadataFetchers"] = ["Music Video Metadata"] if on == "on" else []
+            to["ImageFetchers"] = ["TheAudioDB (Music Video Metadata)"] if on == "on" else []
     call("POST", "/Library/VirtualFolders/LibraryOptions", {"Id": lib["ItemId"], "LibraryOptions": opts}, t)
     print(f"fetcher {on}")
 
