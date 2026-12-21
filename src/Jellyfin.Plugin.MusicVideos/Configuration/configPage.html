@@ -12,8 +12,22 @@
                     <div class="sectionTitleContainer flex align-items-center">
                         <h2 class="sectionTitle">Music Video Metadata</h2>
                     </div>
-                    <p>Fills in the artist, title and year of music videos. Turn it on under the Music Videos library's
-                        <b>Metadata downloaders</b>. A <code>.nfo</code> file's values always win over what it finds.</p>
+                    <p>Fills in the artist, title, year, album and genres of music videos. Turn it on under the
+                        Music Videos library's <b>Metadata downloaders</b>, then refresh the library.</p>
+                    <p><b>Manual</b>, the default, sends nothing anywhere. It takes the artist from the folder name
+                        (collaborations such as <code>A feat. B</code> or <code>A, B</code> become several artists), cleans
+                        tags such as <code>(Official Video)</code> and <code>[HD]</code> from the title, and takes the year
+                        from <code>[1985]</code> and an event tag such as <code>Eurovision 1974</code> from the file name.</p>
+                    <p><b>MusicBrainz</b> also matches each video to its recording on MusicBrainz, and fills in the artist
+                        credit, the year the song was first released, the original album, genres and MusicBrainz ids.
+                        <b>Identify</b> lists the candidates. A weak match fills nothing rather than guess.</p>
+                    <p><b>MusicBrainz + TheAudioDB</b> also adds a description, the director and stills from the video,
+                        using your own TheAudioDB key.</p>
+                    <p>Values in a video's <code>.nfo</code> are never overwritten. A title that is still just the file
+                        name is cleaned on the next refresh; a title you've typed, or locked, is left alone.</p>
+                    <p>It works best with a folder per video: <code>Artist/Title/Title [1985].mp4</code>. Add
+                        <code>[mbid-&lt;recording id&gt;]</code> to a file name to pick the exact MusicBrainz recording.
+                        More in the <a is="emby-linkbutton" class="button-link" href="https://github.com/apellew/jellyfin-plugin-musicvideos#readme" target="_blank" rel="noopener">README</a>.</p>
 
                     <div class="selectContainer">
                         <label class="selectLabel" for="Mode">Mode</label>
@@ -82,12 +96,21 @@
                         <button is="emby-button" type="submit" class="raised button-submit block emby-button"><span>Save</span></button>
                     </div>
 
-                    <h3>Credits</h3>
-                    <p>Online metadata comes from <a is="emby-linkbutton" class="button-link" href="https://musicbrainz.org" target="_blank" rel="noopener">MusicBrainz</a>
-                        (core data CC0; genres CC BY-NC-SA 3.0) and, in the third mode,
-                        <a is="emby-linkbutton" class="button-link" href="https://www.theaudiodb.com" target="_blank" rel="noopener">TheAudioDB</a>.
-                        This plugin is free software under the GPL-3.0:
-                        <a is="emby-linkbutton" class="button-link" href="https://github.com/apellew/jellyfin-plugin-musicvideos" target="_blank" rel="noopener">source and issues</a>.</p>
+                    <h3>Acknowledgements</h3>
+                    <p>Metadata in the online modes comes from <a is="emby-linkbutton" class="button-link" href="https://musicbrainz.org" target="_blank" rel="noopener">MusicBrainz</a>, run by the
+                        MetaBrainz Foundation. Its core data is public domain
+                        (<a is="emby-linkbutton" class="button-link" href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0</a>). Its genres and tags are
+                        licensed <a is="emby-linkbutton" class="button-link" href="https://creativecommons.org/licenses/by-nc-sa/3.0/" target="_blank" rel="noopener">CC BY-NC-SA 3.0</a>, which is
+                        why genres can be turned off above.
+                        See <a is="emby-linkbutton" class="button-link" href="https://musicbrainz.org/doc/About/Data_License" target="_blank" rel="noopener">MusicBrainz's data licence</a>.</p>
+                    <p>Descriptions, directors and stills in the third mode come from
+                        <a is="emby-linkbutton" class="button-link" href="https://www.theaudiodb.com" target="_blank" rel="noopener">TheAudioDB</a>, under its
+                        <a is="emby-linkbutton" class="button-link" href="https://www.theaudiodb.com/docs_terms_of_use.php" target="_blank" rel="noopener">terms of use</a>, with your own key.</p>
+                    <p>This plugin is not affiliated with or endorsed by the MetaBrainz Foundation, TheAudioDB or Jellyfin.
+                        It is built on Jellyfin's plugin packages, which are GPL-3.0.</p>
+                    <p>Music Video Metadata is free software under the
+                        <a is="emby-linkbutton" class="button-link" href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noopener">GNU GPL-3.0</a>:
+                        <a is="emby-linkbutton" class="button-link" href="https://github.com/apellew/jellyfin-plugin-musicvideos" target="_blank" rel="noopener">source code, issues and licences</a>.</p>
                 </form>
             </div>
         </div>

@@ -13,13 +13,15 @@ ChatGPT (OpenAI) in December 2026, and is published unchanged; its embedded
 C2PA record says so. OpenAI's terms assign the output to the user, so it is
 ours and is published under this repository's licence. `icon-512.png`,
 `icon-256.png` and `icon-128.png` are scaled copies of it, nothing else
-changed.
+changed. `banner-1280x720.png` is the icon at 640 px, centred on its own
+background colour, because Jellyfin shows plugin images at 16:9 and crops
+anything else.
 
 ## What the release zip contains
 
 The zip holds `Jellyfin.Plugin.MusicVideos.dll` (ours), `meta.json` (ours),
-`LICENSE`, and `icon.png` (ours: `images/icon-512.png`, see "The icon"), which
-Jellyfin shows on the plugin's page. **No third-party code is shipped.** `scripts/check-licences.sh` fails the
+`LICENSE`, and `banner.png` (ours: `images/banner-1280x720.png`, see "The
+icon"), which Jellyfin shows on the plugin's page. **No third-party code is shipped.** `scripts/check-licences.sh` fails the
 build if anything else ends up in the publish folder.
 
 ## Built against, not shipped

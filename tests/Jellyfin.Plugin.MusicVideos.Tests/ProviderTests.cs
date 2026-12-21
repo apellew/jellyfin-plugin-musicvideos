@@ -169,6 +169,6 @@ public class PluginInfoTests
     public void MetaJsonNamesTheIcon()
     {
         var meta = System.Text.Json.JsonDocument.Parse(RepoFile("src/Jellyfin.Plugin.MusicVideos/meta.json")).RootElement;
-        Assert.Equal("icon.png", meta.GetProperty("imagePath").GetString());
+        Assert.Equal("banner.png", meta.GetProperty("imagePath").GetString());
     }
 }

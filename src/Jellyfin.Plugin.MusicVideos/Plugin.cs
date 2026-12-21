@@ -20,10 +20,11 @@ public class Plugin : BasePlugin<PluginConfiguration>, IHasWebPages
     public const string PluginName = "Music Video Metadata";
 
     /// <summary>
-    /// The description on the plugin's dashboard page. meta.json and manifest.json carry the same
-    /// text; a test checks they match.
+    /// The description on the plugin's dashboard page. Jellyfin shows it as one plain paragraph, so
+    /// it stays short; the details are on the settings page. meta.json and manifest.json carry the
+    /// same text; a test checks they match.
     /// </summary>
-    public const string PluginDescription = "Fills in metadata for Music Videos libraries, which Jellyfin has no metadata fetcher for. Choose one of three modes in Settings. Manual (the default) makes no network calls: it takes the artist from the folder name, splitting collaborations such as \"A feat. B\" or \"A, B\"; cleans the title of tags such as \"(Official Video)\" and \"[HD]\"; and takes the year from \"[1985]\" and an event tag such as \"Eurovision 1974\" from the file name. Anything already in a video's .nfo file is never overwritten, and titles that are still just the file name are cleaned on the next refresh. MusicBrainz mode also matches each video to its recording on MusicBrainz and fills in the artist credit, the year it was first released, the original album, genres and MusicBrainz ids. Identify lists the candidates, and a weak match fills nothing rather than a guess. MusicBrainz + TheAudioDB mode, with your own free or paid TheAudioDB key, adds a description, the director and stills from the video. Works best with a folder per video: Artist/Title/Title [year].mp4. Acknowledgements: metadata comes from MusicBrainz (musicbrainz.org), whose core data is CC0 and whose genres are CC BY-NC-SA 3.0 (genres can be turned off), and from TheAudioDB (theaudiodb.com), under its terms of use. This plugin is not affiliated with or endorsed by MetaBrainz, TheAudioDB or Jellyfin. It is free software under the GPL-3.0; the source code is at https://github.com/apellew/jellyfin-plugin-musicvideos.";
+    public const string PluginDescription = "Fills in the artist, title, year, album and genres of music videos, which Jellyfin has no metadata fetcher for. Manual mode, the default, works offline from folder and file names. MusicBrainz mode matches each video to its recording on MusicBrainz. MusicBrainz + TheAudioDB mode, with your own key, also adds a description, the director and stills. Values in a video's .nfo are never overwritten, and a weak match fills nothing rather than guess. Open Settings for the modes, how to name files and the full acknowledgements. Data from MusicBrainz (CC0; genres CC BY-NC-SA 3.0) and TheAudioDB. Not affiliated with MetaBrainz, TheAudioDB or Jellyfin. Free software under the GPL-3.0.";
 
     /// <summary>
     /// Initializes a new instance of the <see cref="Plugin"/> class.
