@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Fails if the publish folder holds anything we don't ship knowingly. The zip carries only our
-# DLL, meta.json and LICENSE (see LICENCES.md): a third-party DLL appearing here means a new
+# DLL, meta.json, LICENSE and icon.png (see LICENCES.md): a third-party DLL appearing here means a new
 # dependency that must be recorded in LICENCES.md first.
 set -euo pipefail
 cd "$(dirname "$0")/.."

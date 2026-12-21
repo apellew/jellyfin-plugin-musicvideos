@@ -237,7 +237,7 @@ A scheduled task, "Organise music videos", that is only ever run by hand:
   config and a dozen one-second dummy videos in the common layouts. Install the
   plugin, scan, and check the fields through the API.
 - **CI** (GitHub Actions): tests on every push. On a tag `vX.Y.Z.W`, it builds
-  `<Name>_X.Y.Z.W.zip` (the DLL, `meta.json` and `LICENSE`), takes its MD5,
+  `<Name>_X.Y.Z.W.zip` (the DLL, `meta.json`, `LICENSE` and the icon), takes its MD5,
   attaches it to a GitHub Release, and adds the version to `manifest.json` on
   `main`.
 - **Install:** add the raw `manifest.json` URL under Dashboard → Plugins →

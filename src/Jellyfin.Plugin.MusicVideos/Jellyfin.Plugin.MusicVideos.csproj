@@ -11,6 +11,7 @@
   </ItemGroup>
   <ItemGroup>
     <EmbeddedResource Include="Configuration\configPage.html" />
+    <EmbeddedResource Include="..\..\images\icon-512.png" LogicalName="Jellyfin.Plugin.MusicVideos.icon.png" />
   </ItemGroup>
   <ItemGroup>
     <InternalsVisibleTo Include="Jellyfin.Plugin.MusicVideos.Tests" />

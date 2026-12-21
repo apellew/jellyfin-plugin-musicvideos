@@ -138,3 +138,37 @@ public class FileNameTitleFixerTests
         Assert.False(FileNameTitleFixer.IsEnabled(null));
     }
 }
+
+public class PluginInfoTests
+{
+    private static string RepoFile(string relative)
+    {
+        var dir = new System.IO.DirectoryInfo(AppContext.BaseDirectory);
+        while (dir is not null && !System.IO.File.Exists(System.IO.Path.Combine(dir.FullName, "manifest.json")))
+        {
+            dir = dir.Parent;
+        }
+
+        Assert.NotNull(dir);
+        return System.IO.File.ReadAllText(System.IO.Path.Combine(dir!.FullName, relative));
+    }
+
+    [Fact]
+    public void DescriptionIsTheSameEverywhere()
+    {
+        var meta = System.Text.Json.JsonDocument.Parse(RepoFile("src/Jellyfin.Plugin.MusicVideos/meta.json")).RootElement;
+        var manifest = System.Text.Json.JsonDocument.Parse(RepoFile("manifest.json")).RootElement[0];
+        Assert.Equal(Plugin.PluginDescription, meta.GetProperty("description").GetString());
+        Assert.Equal(Plugin.PluginDescription, manifest.GetProperty("description").GetString());
+        Assert.Equal(meta.GetProperty("overview").GetString(), manifest.GetProperty("overview").GetString());
+        Assert.Contains("MusicBrainz", Plugin.PluginDescription, StringComparison.Ordinal);
+        Assert.Contains("CC BY-NC-SA", Plugin.PluginDescription, StringComparison.Ordinal);
+    }
+
+    [Fact]
+    public void MetaJsonNamesTheIcon()
+    {
+        var meta = System.Text.Json.JsonDocument.Parse(RepoFile("src/Jellyfin.Plugin.MusicVideos/meta.json")).RootElement;
+        Assert.Equal("icon.png", meta.GetProperty("imagePath").GetString());
+    }
+}

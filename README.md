@@ -84,7 +84,10 @@ turn it on as a metadata downloader for your Music Videos library. Jellyfin
 checks each download against the MD5 in the manifest.
 
 To install by hand instead, unzip a release into a folder under Jellyfin's
-`plugins/` directory and restart.
+`plugins/` directory and restart. Add the repository above as well, or the
+plugin's page shows "An error occurred while getting the plugin details from
+the repository" and leaves the developer and repository blank: Jellyfin looks
+the plugin up in your repositories, and finds it only in one that lists it.
 
 ## Building
 

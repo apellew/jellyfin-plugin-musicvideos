@@ -40,7 +40,7 @@ before writing code. The decisions settled so far:
 ## Releases
 
 1. Push a tag `vX.Y.Z.W`.
-2. Actions builds `<Name>_X.Y.Z.W.zip` (the DLL, `meta.json` and `LICENSE`).
+2. Actions builds `<Name>_X.Y.Z.W.zip` (the DLL, `meta.json`, `LICENSE` and the icon).
 3. It attaches the zip to a GitHub Release and adds the version, with the zip's
    **MD5**, to `manifest.json` on `main`.
 

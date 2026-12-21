@@ -17,8 +17,9 @@ changed.
 
 ## What the release zip contains
 
-The zip holds `Jellyfin.Plugin.MusicVideos.dll` (ours), `meta.json` (ours) and
-`LICENSE`. **No third-party code is shipped.** `scripts/check-licences.sh` fails the
+The zip holds `Jellyfin.Plugin.MusicVideos.dll` (ours), `meta.json` (ours),
+`LICENSE`, and `icon.png` (ours: `images/icon-512.png`, see "The icon"), which
+Jellyfin shows on the plugin's page. **No third-party code is shipped.** `scripts/check-licences.sh` fails the
 build if anything else ends up in the publish folder.
 
 ## Built against, not shipped

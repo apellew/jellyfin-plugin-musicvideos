@@ -1,15 +1,16 @@
 {
   "category": "Metadata",
   "changelog": "",
-  "description": "Fills in artist, title and year for music videos from folder and file names, with optional MusicBrainz and TheAudioDB lookups.",
+  "description": "Fills in metadata for Music Videos libraries, which Jellyfin has no metadata fetcher for. Choose one of three modes in Settings. Manual (the default) makes no network calls: it takes the artist from the folder name, splitting collaborations such as \"A feat. B\" or \"A, B\"; cleans the title of tags such as \"(Official Video)\" and \"[HD]\"; and takes the year from \"[1985]\" and an event tag such as \"Eurovision 1974\" from the file name. Anything already in a video's .nfo file is never overwritten, and titles that are still just the file name are cleaned on the next refresh. MusicBrainz mode also matches each video to its recording on MusicBrainz and fills in the artist credit, the year it was first released, the original album, genres and MusicBrainz ids. Identify lists the candidates, and a weak match fills nothing rather than a guess. MusicBrainz + TheAudioDB mode, with your own free or paid TheAudioDB key, adds a description, the director and stills from the video. Works best with a folder per video: Artist/Title/Title [year].mp4. Acknowledgements: metadata comes from MusicBrainz (musicbrainz.org), whose core data is CC0 and whose genres are CC BY-NC-SA 3.0 (genres can be turned off), and from TheAudioDB (theaudiodb.com), under its terms of use. This plugin is not affiliated with or endorsed by MetaBrainz, TheAudioDB or Jellyfin. It is free software under the GPL-3.0; the source code is at https://github.com/apellew/jellyfin-plugin-musicvideos.",
   "guid": "15c21097-9c39-46b2-8785-ce4c16b1fd27",
   "name": "Music Video Metadata",
-  "overview": "Metadata for music videos",
+  "overview": "Artist, title, year, album and genres for music videos: offline from file names, or from MusicBrainz and TheAudioDB",
   "owner": "apellew",
   "targetAbi": "12.4.0.0",
   "timestamp": "2026-12-21T00:00:00.0000000Z",
   "version": "0.1.0.0",
   "status": "Active",
   "autoUpdate": true,
+  "imagePath": "icon.png",
   "assemblies": [ "Jellyfin.Plugin.MusicVideos.dll" ]
 }
