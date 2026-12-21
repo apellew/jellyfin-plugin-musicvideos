@@ -42,9 +42,8 @@ public class FileNameTitleFixer : ICustomMetadataProvider<MusicVideo>
     /// <inheritdoc />
     public Task<ItemUpdateType> FetchAsync(MusicVideo item, MetadataRefreshOptions options, CancellationToken cancellationToken)
     {
-        if (string.IsNullOrEmpty(item.Path) || item.IsLocked || item.LockedFields.Contains(MetadataField.Name)
-            || !MusicVideoMetadataProvider.IsRawFileName(item.Name, item.Path)
-            || !IsEnabled(_libraryManager.GetLibraryOptions(item)))
+        var matchedYear = !string.IsNullOrEmpty(item.Path) && MusicVideoMetadataProvider.MatchedYears.TryRemove(item.Path, out var y) ? y : (int?)null;
+        if (string.IsNullOrEmpty(item.Path) || item.IsLocked || !IsEnabled(_libraryManager.GetLibraryOptions(item)))
         {
             return Task.FromResult(ItemUpdateType.None);
         }
@@ -54,16 +53,40 @@ public class FileNameTitleFixer : ICustomMetadataProvider<MusicVideo>
             item.Path,
             LibraryRoots.Find(_libraryManager, item.Path),
             new NameParserOptions { SplitAmpersand = config.SplitAmpersand, SplitCamelCase = config.SplitCamelCase });
-        var title = NewTitle(item.Name, item.Path, parsed.Title);
-        if (title is null)
+        var update = ItemUpdateType.None;
+
+        var title = item.LockedFields.Contains(MetadataField.Name) ? null : NewTitle(item.Name, item.Path, parsed.Title);
+        if (title is not null)
         {
-            return Task.FromResult(ItemUpdateType.None);
+            _logger.LogDebug("Title of {Path}: {Old} -> {New}", item.Path, item.Name, title);
+            item.Name = title;
+            update |= ItemUpdateType.MetadataEdit;
         }
 
-        _logger.LogDebug("Title of {Path}: {Old} -> {New}", item.Path, item.Name, title);
-        item.Name = title;
-        return Task.FromResult(ItemUpdateType.MetadataEdit);
+        var year = NewYear(item.ProductionYear, parsed.Year, matchedYear);
+        if (year is int ny)
+        {
+            _logger.LogInformation("Year of {Path}: {Old} -> {New} (first release on MusicBrainz)", item.Path, item.ProductionYear, ny);
+            item.ProductionYear = ny;
+            item.PremiereDate = new DateTime(ny, 1, 1, 0, 0, 0, DateTimeKind.Utc);
+            update |= ItemUpdateType.MetadataEdit;
+        }
+
+        return Task.FromResult(update);
     }
+
+    /// <summary>
+    /// The year to set, or null to leave it: MusicBrainz's first-release year of a confident match,
+    /// when it is earlier than the stored one and the file name carries no year. Jellyfin often fills
+    /// a year from the file's date; a video really made years after its song would lose its year too,
+    /// which is why a year in the name, or a locked item, always wins.
+    /// </summary>
+    /// <param name="current">The stored year.</param>
+    /// <param name="nameYear">The year in the file name.</param>
+    /// <param name="matchedYear">MusicBrainz's year, if this refresh matched.</param>
+    /// <returns>The new year, or null.</returns>
+    internal static int? NewYear(int? current, int? nameYear, int? matchedYear)
+        => nameYear is null && matchedYear is int m && current is int c && m < c ? m : null;
 
     /// <summary>
     /// The title to set, or null to leave it: only when the current one is the raw file name and

@@ -26,6 +26,13 @@ namespace Jellyfin.Plugin.MusicVideos.Providers;
 /// </summary>
 public class MusicVideoMetadataProvider : IRemoteMetadataProvider<MusicVideo, MusicVideoInfo>, IHasOrder
 {
+    /// <summary>
+    /// The first-release year of each video's confident MusicBrainz match, by path, for
+    /// <see cref="FileNameTitleFixer"/> to apply after the refresh: Jellyfin keeps an existing year
+    /// over a fetcher's.
+    /// </summary>
+    internal static readonly System.Collections.Concurrent.ConcurrentDictionary<string, int> MatchedYears = new(StringComparer.Ordinal);
+
     private readonly ILibraryManager _libraryManager;
     private readonly MusicBrainzClient _musicBrainz;
     private readonly TheAudioDbClient _theAudioDb;
@@ -441,6 +448,11 @@ public class MusicVideoMetadataProvider : IRemoteMetadataProvider<MusicVideo, Mu
                 ? await _musicBrainz.GetArtistGenresAsync(recording.Credits[0].Id, cancellationToken).ConfigureAwait(false)
                 : Array.Empty<MbGenre>();
             genres = PickGenres(recording.Genres, artistGenres);
+        }
+
+        if (year is int matchedYear && nameYear is null && !string.IsNullOrEmpty(info.Path))
+        {
+            MatchedYears[info.Path] = matchedYear;
         }
 
         FillFromRecording(result, recording, year, config.EnableAlbum ? album : null, genres, keepArtists, nameYear.HasValue);

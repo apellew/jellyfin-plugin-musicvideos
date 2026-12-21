@@ -65,4 +65,15 @@ public class PluginConfiguration : BasePluginConfiguration
     /// fill nothing.
     /// </summary>
     public int MatchThreshold { get; set; } = 85;
+
+    /// <summary>
+    /// Gets or sets a value indicating whether "Organise music videos" only lists what it would do.
+    /// </summary>
+    public bool OrganiseDryRun { get; set; } = true;
+
+    /// <summary>
+    /// Gets or sets a value indicating whether "Organise music videos" moves a video it can't name
+    /// with confidence to a "zz ingest-failed" folder in its library.
+    /// </summary>
+    public bool OrganiseIngestFailed { get; set; }
 }

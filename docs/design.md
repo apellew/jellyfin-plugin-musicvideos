@@ -134,8 +134,11 @@ changes with Jellyfin's releases.
   blanks the year and hand-written `.nfo` titles. So a post-refresh step
   (`FileNameTitleFixer`, an `ICustomMetadataProvider`) replaces a title only
   while it is still exactly the file name, never a locked one, and only in
-  libraries where the plugin is a fetcher (decided 2026-12-21, #1). Years
-  are left alone: an encode-date year can't be told from a real one.
+  libraries where the plugin is a fetcher (decided 2026-12-21, #1).
+- The same step replaces a stored year with a confident MusicBrainz match's
+  first-release year when that is earlier, the name has no year and the item
+  isn't locked (decided 2026-12-21, #10). The fetcher hands the year over by
+  path, because Jellyfin keeps an existing year over a fetcher's.
 - Core **joins** a fetcher's artists to the `.nfo`'s rather than keeping the
   `.nfo`'s, so the plugin offers no artists when the video's `.nfo` names one.
 - Our `IExternalId` registrations give music videos a MusicBrainz recording
@@ -184,17 +187,25 @@ Music Videos/
 
 ## Rename task (decided 2026-12-21; #9)
 
-A scheduled task, "Organise music videos", that is only ever run by hand:
-- A **dry run** first: a list of old path → new path to approve.
-- Renames to the convention, moving the video's `.nfo`, artwork and
-  subtitles with it, and writes an **undo file**.
-- **Carries user data over**: each user's played state, play count, resume
-  point and favourite are read before and set on the new item after the
-  scan. A rename is otherwise a new item to Jellyfin (its id comes from the
-  path).
-- **Optional "zz ingest-failed" folder**: a video the task can't name with
-  confidence (no artist or title, or in an online mode no match above the
-  threshold) moves there instead, for a person to sort out.
+Two scheduled tasks, run only by hand: "Organise music videos" and "Undo the
+last music video organise" (`Organise/`).
+- A **dry run** (on by default) writes the plan to
+  `<data>/music-video-metadata/organise-plan.json`; the settings page shows it
+  through `GET /MusicVideoMetadata/OrganisePlan` (administrators only).
+- The new name is `Artist/Title/Title (Event) [year].ext`. The year is written
+  only if it came from the old name or a MusicBrainz match (the plugin dates
+  those to 1 January), never a file-date year. Artist order comes from the old
+  name when it names the same artists, because Jellyfin doesn't keep the
+  order.
+- Companions move with the video (`Title.*`, `Title-*`, and folder artwork
+  when the video has the folder to itself). Nothing is overwritten; clashes
+  are listed and left. Empty folders are removed up to the library folder.
+- **User data**: each user's played state, play count, last played, resume
+  point, favourite and rating are saved before the move and set on the new
+  item once the (queued) library scan has created it. They are kept in the
+  undo file too, so an undo can restore them.
+- **"zz ingest-failed"** (optional): no artist or title, or in an online mode
+  no MusicBrainz match, moves there, keeping its relative path.
 
 ## Data sources and terms
 

@@ -10,8 +10,11 @@
     <PackageReference Include="Jellyfin.Model" Version="12.4.0" ExcludeAssets="runtime" />
   </ItemGroup>
   <ItemGroup>
+    <!-- ASP.NET Core, for the settings page's small API; part of the .NET runtime the server runs on. -->
+    <FrameworkReference Include="Microsoft.AspNetCore.App" />
+  </ItemGroup>
+  <ItemGroup>
     <EmbeddedResource Include="Configuration\configPage.html" />
-    <EmbeddedResource Include="..\..\images\icon-512.png" LogicalName="Jellyfin.Plugin.MusicVideos.icon.png" />
   </ItemGroup>
   <ItemGroup>
     <InternalsVisibleTo Include="Jellyfin.Plugin.MusicVideos.Tests" />

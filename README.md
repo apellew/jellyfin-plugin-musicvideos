@@ -63,9 +63,35 @@ Music Videos/
   `.nfo`.
 - **Don't name several files `Artist/Artist - Song.m4v`.** Jellyfin reads
   `Folder/Folder - X` files as versions of one video before any plugin runs.
-- **Years of videos already in a library** aren't replaced: Jellyfin often fills
-  the year from the file's encode date, and that can't be told apart from a real
-  one. Correct those by hand, or name the file with its `[year]`.
+- **Years.** Jellyfin often fills a video's year from the file's date. In the
+  online modes, when a refresh finds a confident MusicBrainz match whose
+  first-release year is earlier than the stored one, the plugin replaces it.
+  A video really made years after its song (a remake or anniversary video)
+  would get the song's year too. To keep a year, put it in the file name
+  (`Title [2019].mp4`) or lock the video's metadata: both always win.
+
+## Organising files
+
+The **Organise music videos** task (Dashboard → Scheduled Tasks) renames videos
+to `Artist/Title/Title [year].ext` using what Jellyfin knows about them. It
+never runs on its own.
+
+- **Dry run is on by default**: the task only writes a plan, shown by **Show the
+  last plan** in the plugin's settings. Untick **Dry run** to rename.
+- The `.nfo`, artwork and subtitles beside a video move and are renamed with
+  it, and so does its folder's artwork when it has the folder to itself.
+  Folders left empty are removed. Nothing is ever overwritten: a clash is left
+  alone and listed.
+- A year goes into a name only when it came from the old name or a MusicBrainz
+  match, never from a file date. Event tags stay: `Waterloo (Eurovision 1974)`.
+- **Played state, play counts, resume points, favourites and ratings carry
+  over.** Jellyfin sees a renamed file as a new video, so the task saves each
+  user's data first and restores it once the library scan has found the new
+  files.
+- **"zz ingest-failed"** (optional): a video it can't name with confidence (no
+  artist or title, or in the online modes no MusicBrainz match) moves to a
+  `zz ingest-failed` folder in its library for you to sort out.
+- **Undo the last music video organise** moves everything back, user data too.
 
 ## Requirements
 

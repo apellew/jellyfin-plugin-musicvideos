@@ -18,5 +18,6 @@ public class ServiceRegistrator : IPluginServiceRegistrator
         serviceCollection.AddSingleton<MusicBrainzClient>();
         serviceCollection.AddHttpClient(nameof(TheAudioDbClient));
         serviceCollection.AddSingleton<TheAudioDbClient>();
+        serviceCollection.AddSingleton<Organise.Organiser>();
     }
 }

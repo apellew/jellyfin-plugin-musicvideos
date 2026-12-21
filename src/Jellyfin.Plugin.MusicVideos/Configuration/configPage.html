@@ -92,9 +92,41 @@
                         <div class="fieldDescription">Below this, the online modes fill nothing. 85 is a careful default.</div>
                     </div>
 
+                    <h3>Organise files</h3>
+                    <p>The <b>Organise music videos</b> task, under <b>Dashboard → Scheduled Tasks</b>, renames videos
+                        to <code>Artist/Title/Title [1985].mp4</code> using what Jellyfin knows about each one, and moves its
+                        <code>.nfo</code>, artwork and subtitles with it. It never runs on its own. Played state, resume
+                        points and favourites are carried over to the renamed videos. The year goes into a name only when it
+                        came from the old name or a MusicBrainz match. <b>Undo the last music video organise</b> moves
+                        everything back.</p>
+
+                    <div class="checkboxContainer checkboxContainer-withDescription">
+                        <label class="emby-checkbox-label">
+                            <input id="OrganiseDryRun" name="OrganiseDryRun" type="checkbox" is="emby-checkbox" />
+                            <span>Dry run</span>
+                        </label>
+                        <div class="fieldDescription checkboxFieldDescription">The task only lists what it would do; see
+                            <b>Show the last plan</b> below. Untick it to rename.</div>
+                    </div>
+
+                    <div class="checkboxContainer checkboxContainer-withDescription">
+                        <label class="emby-checkbox-label">
+                            <input id="OrganiseIngestFailed" name="OrganiseIngestFailed" type="checkbox" is="emby-checkbox" />
+                            <span>Move videos it can't name to "zz ingest-failed"</span>
+                        </label>
+                        <div class="fieldDescription checkboxFieldDescription">A video with no artist or title, or in an
+                            online mode no MusicBrainz match, goes to a <code>zz ingest-failed</code> folder in its library for
+                            you to sort out. Otherwise it is left where it is.</div>
+                    </div>
+
                     <div>
                         <button is="emby-button" type="submit" class="raised button-submit block emby-button"><span>Save</span></button>
                     </div>
+
+                    <div>
+                        <button is="emby-button" type="button" id="ShowPlan" class="raised block emby-button"><span>Show the last plan</span></button>
+                    </div>
+                    <div id="Plan"></div>
 
                     <h3>Acknowledgements</h3>
                     <p>Metadata in the online modes comes from <a is="emby-linkbutton" class="button-link" href="https://musicbrainz.org" target="_blank" rel="noopener">MusicBrainz</a>, run by the
@@ -118,7 +150,39 @@
             (function () {
                 var pluginId = '15c21097-9c39-46b2-8785-ce4c16b1fd27';
                 var page = document.querySelector('#MusicVideoMetadataConfigPage');
-                var checks = ['EnableGenres', 'EnableAlbum', 'SplitAmpersand', 'SplitCamelCase'];
+                var checks = ['EnableGenres', 'EnableAlbum', 'SplitAmpersand', 'SplitCamelCase', 'OrganiseDryRun', 'OrganiseIngestFailed'];
+
+
+                function esc(t) {
+                    var d = document.createElement('div');
+                    d.textContent = t == null ? '' : String(t);
+                    return d.innerHTML;
+                }
+
+                var actions = ['Keep', 'Rename', 'IngestFailed', 'Skip', 'Conflict'];
+                var labels = { Keep: 'Already named', Rename: 'Rename', IngestFailed: 'To zz ingest-failed', Skip: 'Left alone', Conflict: 'Clash: left alone' };
+
+                page.querySelector('#ShowPlan').addEventListener('click', function () {
+                    var out = page.querySelector('#Plan');
+                    ApiClient.getJSON(ApiClient.getUrl('MusicVideoMetadata/OrganisePlan')).then(function (plan) {
+                        var steps = plan.Steps.filter(function (s) { return actions[s.Action] !== 'Keep' && s.Action !== 'Keep'; });
+                        var kept = plan.Steps.length - steps.length;
+                        var html = '<p>' + esc(new Date(plan.Created).toLocaleString()) + (plan.DryRun ? ' (dry run: nothing moved)' : '') +
+                            '. ' + kept + ' already named, ' + steps.length + ' below.</p>';
+                        if (steps.length) {
+                            html += '<table style="width:100%;border-collapse:collapse"><tr><th style="text-align:left">What</th><th style="text-align:left">From</th><th style="text-align:left">To / why</th></tr>';
+                            steps.forEach(function (s) {
+                                var a = typeof s.Action === 'number' ? actions[s.Action] : s.Action;
+                                html += '<tr style="border-top:1px solid rgba(255,255,255,.1)"><td>' + esc(labels[a] || a) + '</td><td>' + esc(s.From) +
+                                    '</td><td>' + esc(s.From === s.To ? s.Reason : s.To) + '</td></tr>';
+                            });
+                            html += '</table>';
+                        }
+                        out.innerHTML = html;
+                    }, function () {
+                        out.innerHTML = '<p>No plan yet: run <b>Organise music videos</b> first.</p>';
+                    });
+                });
 
                 page.addEventListener('pageshow', function () {
                     Dashboard.showLoadingMsg();

@@ -122,6 +122,18 @@ public class FileNameTitleFixerTests
         Assert.Equal(expected, FileNameTitleFixer.NewTitle(current, path, cleaned));
     }
 
+    [Theory]
+    [InlineData(2026, null, 1974, 1974)]
+    [InlineData(2026, 2026, 1974, null)]
+    [InlineData(1974, null, 1974, null)]
+    [InlineData(1974, null, 1980, null)]
+    [InlineData(null, null, 1974, null)]
+    [InlineData(2026, null, null, null)]
+    public void ReplacesALaterYearWithTheMatchedOne(int? current, int? nameYear, int? matched, int? expected)
+    {
+        Assert.Equal(expected, FileNameTitleFixer.NewYear(current, nameYear, matched));
+    }
+
     [Fact]
     public void OnlyWhereThePluginIsAFetcher()
     {
