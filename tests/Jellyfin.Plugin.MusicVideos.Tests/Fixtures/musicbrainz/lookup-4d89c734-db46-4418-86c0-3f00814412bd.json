@@ -1,0 +1,1482 @@
+{
+ "title": "Africa",
+ "first-release-date": "1982",
+ "id": "4d89c734-db46-4418-86c0-3f00814412bd",
+ "artist-credit": [
+  {
+   "artist": {
+    "disambiguation": "US rock group",
+    "id": "aab5c954-cabe-432e-899e-1c4f99757327",
+    "name": "Toto",
+    "country": "US",
+    "sort-name": "Toto",
+    "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+    "type": "Group"
+   },
+   "joinphrase": "",
+   "name": "Toto"
+  }
+ ],
+ "disambiguation": "",
+ "video": false,
+ "relations": [],
+ "releases": [
+  {
+   "date": "1982",
+   "status": "Official",
+   "packaging": "Cardboard/Paper Sleeve",
+   "quality": "normal",
+   "barcode": "",
+   "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+   "release-group": {
+    "releases": [],
+    "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9",
+    "primary-type": "Single",
+    "disambiguation": "",
+    "secondary-type-ids": [],
+    "secondary-types": [],
+    "title": "Africa",
+    "id": "5754545e-891d-4556-bc61-9643ade389c8",
+    "first-release-date": "1982",
+    "artist-credit": [
+     {
+      "artist": {
+       "type": "Group",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "id": "aab5c954-cabe-432e-899e-1c4f99757327",
+       "name": "Toto",
+       "sort-name": "Toto",
+       "country": "US",
+       "disambiguation": "US rock group"
+      },
+      "joinphrase": "",
+      "name": "Toto"
+     }
+    ]
+   },
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "disambiguation": "",
+   "release-events": [
+    {
+     "date": "1982",
+     "area": {
+      "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+      "name": "Europe",
+      "sort-name": "Europe",
+      "disambiguation": "",
+      "type": null,
+      "iso-3166-1-codes": [
+       "XE"
+      ],
+      "type-id": null
+     }
+    }
+   ],
+   "text-representation": {
+    "script": null,
+    "language": "eng"
+   },
+   "id": "01d330b9-86ef-4fe2-8a14-208833e90345",
+   "artist-credit": [
+    {
+     "name": "Toto",
+     "joinphrase": "",
+     "artist": {
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+      "type": "Group",
+      "disambiguation": "US rock group",
+      "country": "US",
+      "sort-name": "Toto",
+      "id": "aab5c954-cabe-432e-899e-1c4f99757327",
+      "name": "Toto"
+     }
+    }
+   ],
+   "country": "XE",
+   "title": "Africa"
+  },
+  {
+   "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f",
+   "barcode": "",
+   "quality": "normal",
+   "date": "1982",
+   "packaging": "Cardboard/Paper Sleeve",
+   "status": "Official",
+   "country": "GB",
+   "artist-credit": [
+    {
+     "artist": {
+      "country": "US",
+      "sort-name": "Toto",
+      "name": "Toto",
+      "id": "aab5c954-cabe-432e-899e-1c4f99757327",
+      "disambiguation": "US rock group",
+      "type": "Group",
+      "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b"
+     },
+     "joinphrase": "",
+     "name": "Toto"
+    }
+   ],
+   "id": "c5dd7c71-d8ec-4786-ba65-80c653ea3dd2",
+   "text-representation": {
+    "script": "Latn",
+    "language": "eng"
+   },
+   "title": "Africa",
+   "disambiguation": "",
+   "release-events": [
+    {
+     "date": "1982",
+     "area": {
+      "disambiguation": "",
+      "name": "United Kingdom",
+      "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+      "sort-name": "United Kingdom",
+      "type-id": null,
+      "type": null,
+      "iso-3166-1-codes": [
+       "GB"
+      ]
+     }
+    }
+   ],
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "release-group": {
+    "title": "Africa",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Toto",
+      "artist": {
+       "disambiguation": "US rock group",
+       "country": "US",
+       "sort-name": "Toto",
+       "name": "Toto",
+       "id": "aab5c954-cabe-432e-899e-1c4f99757327",
+       "type-id": "e431f5f6-b5d2-343d-8b36-72607fffb74b",
+       "type": "Group"
+      }
+     }
+    ],
+    "first-release-date": "1982",
+    "id": "5754545e-891d-4556-bc61-9643ade389c8",
+    "secondary-type-ids": [],
+    "disambiguation": "",
+    "secondary-types": [],
+    "primary-type": "Single",
+    "releases": [],
+    "primary-type-id": "d6038452-8ee0-3f68-affc-2de9a1ede0b9"
+   }
+  },
+  {
+   "artist-credit": [
+    {
+     "joinphrase": "",
+     "name": "Various Artists",
+     "artist": {
+      "disambiguation": "add compilations to this artist",
+      "name": "Various Artists",
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "sort-name": "Various Artists",
+      "country": null,
+      "type-id": "ac897045-5043-3294-969b-187360e45d86",
+      "type": "Other"
+     }
+    }
+   ],
+   "country": "GB",
+   "text-representation": {
+    "script": "Latn",
+    "language": "eng"
+   },
+   "id": "82e338dc-dda0-4858-84ad-4485a945e492",
+   "title": "25 Years of Rock ’n’ Roll: 1983: 20 of the Year’s Greatest Tracks",
+   "release-events": [
+    {
+     "date": "1988",
+     "area": {
+      "disambiguation": "",
+      "sort-name": "United Kingdom",
+      "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+      "name": "United Kingdom",
+      "type-id": null,
+      "iso-3166-1-codes": [
+       "GB"
+      ],
+      "type": null
+     }
+    }
+   ],
+   "disambiguation": "",
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "release-group": {
+    "primary-type": "Album",
+    "releases": [],
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "secondary-type-ids": [
+     "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+    ],
+    "disambiguation": "",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Various Artists",
+      "artist": {
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "type": "Other",
+       "disambiguation": "add compilations to this artist",
+       "country": null,
+       "sort-name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists"
+      }
+     }
+    ],
+    "id": "94ade07e-62d4-4146-98e0-115b13655434",
+    "first-release-date": "1988",
+    "title": "25 Years of Rock ’n’ Roll: 1983: 20 of the Year’s Greatest Tracks"
+   },
+   "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+   "barcode": "5015773008325",
+   "quality": "normal",
+   "date": "1988",
+   "packaging": "Jewel Case",
+   "status": "Official"
+  },
+  {
+   "packaging": "Fatbox",
+   "status": "Official",
+   "date": "1991",
+   "packaging-id": "57429523-ffe6-3336-9381-32565c142c18",
+   "barcode": "",
+   "quality": "normal",
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "release-group": {
+    "secondary-types": [
+     "Compilation"
+    ],
+    "disambiguation": "",
+    "secondary-type-ids": [
+     "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+    ],
+    "id": "0cf8797e-560b-3272-8390-d8e802a37280",
+    "first-release-date": "1991",
+    "artist-credit": [
+     {
+      "name": "Various Artists",
+      "joinphrase": "",
+      "artist": {
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "country": null,
+       "sort-name": "Various Artists",
+       "disambiguation": "add compilations to this artist",
+       "type": "Other",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86"
+      }
+     }
+    ],
+    "title": "More Than a Feeling",
+    "primary-type": "Album",
+    "releases": [],
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+   },
+   "title": "More Than a Feeling",
+   "artist-credit": [
+    {
+     "joinphrase": "",
+     "name": "Various Artists",
+     "artist": {
+      "disambiguation": "add compilations to this artist",
+      "sort-name": "Various Artists",
+      "country": null,
+      "name": "Various Artists",
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "type-id": "ac897045-5043-3294-969b-187360e45d86",
+      "type": "Other"
+     }
+    }
+   ],
+   "country": "GB",
+   "id": "a2922746-4368-4537-a84b-3046a05c4363",
+   "text-representation": {
+    "script": "Latn",
+    "language": "eng"
+   },
+   "release-events": [
+    {
+     "area": {
+      "type": null,
+      "iso-3166-1-codes": [
+       "GB"
+      ],
+      "type-id": null,
+      "name": "United Kingdom",
+      "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+      "sort-name": "United Kingdom",
+      "disambiguation": ""
+     },
+     "date": "1991"
+    }
+   ],
+   "disambiguation": ""
+  },
+  {
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "release-group": {
+    "primary-type": "Album",
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+    "releases": [],
+    "secondary-types": [
+     "Compilation"
+    ],
+    "secondary-type-ids": [
+     "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+    ],
+    "disambiguation": "",
+    "artist-credit": [
+     {
+      "name": "Various Artists",
+      "joinphrase": "",
+      "artist": {
+       "disambiguation": "add compilations to this artist",
+       "country": null,
+       "sort-name": "Various Artists",
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "type": "Other"
+      }
+     }
+    ],
+    "first-release-date": "1996-09-02",
+    "id": "bc7d7a4d-a9ea-4bac-a0ef-3643065654df",
+    "title": "25 Years of Number 1 Hits, Volume 6: 1981/1982/1983"
+   },
+   "title": "25 Years of Number 1 Hits, Volume 6: 1981/1982/1983",
+   "id": "e3409e4b-3dc0-45a3-83c7-09b71a099a66",
+   "text-representation": {
+    "language": "eng",
+    "script": "Latn"
+   },
+   "artist-credit": [
+    {
+     "joinphrase": "",
+     "name": "Various Artists",
+     "artist": {
+      "disambiguation": "add compilations to this artist",
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists",
+      "country": null,
+      "sort-name": "Various Artists",
+      "type-id": "ac897045-5043-3294-969b-187360e45d86",
+      "type": "Other"
+     }
+    }
+   ],
+   "country": "GB",
+   "release-events": [
+    {
+     "date": "1996-09-02",
+     "area": {
+      "iso-3166-1-codes": [
+       "GB"
+      ],
+      "type": null,
+      "type-id": null,
+      "sort-name": "United Kingdom",
+      "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+      "name": "United Kingdom",
+      "disambiguation": ""
+     }
+    }
+   ],
+   "disambiguation": "",
+   "status": "Official",
+   "packaging": "Jewel Case",
+   "date": "1996-09-02",
+   "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+   "quality": "normal",
+   "barcode": null
+  },
+  {
+   "title": "80's Alive Red",
+   "country": "JP",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "type": "Other",
+      "type-id": "ac897045-5043-3294-969b-187360e45d86",
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists",
+      "sort-name": "Various Artists",
+      "country": null,
+      "disambiguation": "add compilations to this artist"
+     }
+    }
+   ],
+   "id": "9882bf53-43f4-4e5b-bb25-2788c5156722",
+   "text-representation": {
+    "language": "jpn",
+    "script": "Jpan"
+   },
+   "disambiguation": "",
+   "release-events": [
+    {
+     "area": {
+      "iso-3166-1-codes": [
+       "JP"
+      ],
+      "type": null,
+      "type-id": null,
+      "name": "Japan",
+      "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+      "sort-name": "Japan",
+      "disambiguation": ""
+     },
+     "date": "1997-01-01"
+    }
+   ],
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "release-group": {
+    "releases": [],
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+    "primary-type": "Album",
+    "artist-credit": [
+     {
+      "artist": {
+       "disambiguation": "add compilations to this artist",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "sort-name": "Various Artists",
+       "country": null,
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "type": "Other"
+      },
+      "joinphrase": "",
+      "name": "Various Artists"
+     }
+    ],
+    "id": "4b6fd830-79a7-4677-ae37-8c1c9325ef36",
+    "first-release-date": "1997-01-01",
+    "title": "80's Alive Red",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "secondary-type-ids": [
+     "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+    ],
+    "disambiguation": ""
+   },
+   "packaging-id": null,
+   "barcode": "4988009828091",
+   "quality": "normal",
+   "packaging": null,
+   "status": "Official",
+   "date": "1997-01-01"
+  },
+  {
+   "date": "1997-11-21",
+   "packaging": null,
+   "status": "Official",
+   "barcode": "4988009119762",
+   "quality": "normal",
+   "packaging-id": null,
+   "release-group": {
+    "title": "80's Alive Red",
+    "artist-credit": [
+     {
+      "artist": {
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "type": "Other",
+       "disambiguation": "add compilations to this artist",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "sort-name": "Various Artists",
+       "country": null
+      },
+      "joinphrase": "",
+      "name": "Various Artists"
+     }
+    ],
+    "id": "4b6fd830-79a7-4677-ae37-8c1c9325ef36",
+    "first-release-date": "1997-01-01",
+    "secondary-type-ids": [
+     "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+    ],
+    "disambiguation": "",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "primary-type": "Album",
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+    "releases": []
+   },
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "disambiguation": "",
+   "release-events": [
+    {
+     "date": "1997-11-21",
+     "area": {
+      "disambiguation": "",
+      "sort-name": "Japan",
+      "name": "Japan",
+      "id": "2db42837-c832-3c27-b4a3-08198f75693c",
+      "type-id": null,
+      "iso-3166-1-codes": [
+       "JP"
+      ],
+      "type": null
+     }
+    }
+   ],
+   "country": "JP",
+   "artist-credit": [
+    {
+     "joinphrase": "",
+     "name": "Various Artists",
+     "artist": {
+      "type-id": "ac897045-5043-3294-969b-187360e45d86",
+      "type": "Other",
+      "disambiguation": "add compilations to this artist",
+      "sort-name": "Various Artists",
+      "country": null,
+      "name": "Various Artists",
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377"
+     }
+    }
+   ],
+   "text-representation": {
+    "script": "Latn",
+    "language": "eng"
+   },
+   "id": "35fad31d-35bc-4acd-a462-16851143a636",
+   "title": "80's Alive Red"
+  },
+  {
+   "packaging-id": "57429523-ffe6-3336-9381-32565c142c18",
+   "barcode": "",
+   "quality": "normal",
+   "date": "1997",
+   "packaging": "Fatbox",
+   "status": "Official",
+   "artist-credit": [
+    {
+     "joinphrase": "",
+     "name": "Various Artists",
+     "artist": {
+      "disambiguation": "add compilations to this artist",
+      "sort-name": "Various Artists",
+      "country": null,
+      "name": "Various Artists",
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "type-id": "ac897045-5043-3294-969b-187360e45d86",
+      "type": "Other"
+     }
+    }
+   ],
+   "country": "GB",
+   "text-representation": {
+    "language": "eng",
+    "script": "Latn"
+   },
+   "id": "5bfc2d0e-4e1c-4bfd-bcf7-f6602ccb723e",
+   "title": "Young at Heart: Classic Hits of the Early 80s",
+   "disambiguation": "",
+   "release-events": [
+    {
+     "area": {
+      "iso-3166-1-codes": [
+       "GB"
+      ],
+      "type": null,
+      "type-id": null,
+      "sort-name": "United Kingdom",
+      "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+      "name": "United Kingdom",
+      "disambiguation": ""
+     },
+     "date": "1997"
+    }
+   ],
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "release-group": {
+    "secondary-types": [
+     "Compilation"
+    ],
+    "disambiguation": "",
+    "secondary-type-ids": [
+     "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+    ],
+    "id": "ad24dcc0-356a-3fab-bf9d-011c843c96d4",
+    "first-release-date": "1997",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Various Artists",
+      "artist": {
+       "type": "Other",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists",
+       "country": null,
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "disambiguation": "add compilations to this artist"
+      }
+     }
+    ],
+    "title": "Young at Heart: Classic Hits of the Early 80s",
+    "primary-type": "Album",
+    "releases": [],
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+   }
+  },
+  {
+   "packaging-id": null,
+   "barcode": "5099749251021",
+   "quality": "normal",
+   "packaging": null,
+   "status": "Official",
+   "date": "1998-11-02",
+   "title": "The All Time Greatest Rock Songs of the 60s, 70s, 80s & 90s, Vol 2",
+   "artist-credit": [
+    {
+     "joinphrase": "",
+     "name": "Various Artists",
+     "artist": {
+      "type-id": "ac897045-5043-3294-969b-187360e45d86",
+      "type": "Other",
+      "disambiguation": "add compilations to this artist",
+      "sort-name": "Various Artists",
+      "country": null,
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "country": "GB",
+   "text-representation": {
+    "language": "eng",
+    "script": "Latn"
+   },
+   "id": "a81cd35c-2817-4078-a25a-868a03c54e12",
+   "release-events": [
+    {
+     "date": "1998-11-02",
+     "area": {
+      "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+      "name": "United Kingdom",
+      "sort-name": "United Kingdom",
+      "disambiguation": "",
+      "type": null,
+      "iso-3166-1-codes": [
+       "GB"
+      ],
+      "type-id": null
+     }
+    }
+   ],
+   "disambiguation": "",
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "release-group": {
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+    "releases": [],
+    "primary-type": "Album",
+    "secondary-type-ids": [
+     "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+    ],
+    "disambiguation": "",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "title": "The All Time Greatest Rock Songs of the 60s, 70s, 80s & 90s, Vol 2",
+    "artist-credit": [
+     {
+      "artist": {
+       "type": "Other",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists",
+       "country": null,
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "disambiguation": "add compilations to this artist"
+      },
+      "joinphrase": "",
+      "name": "Various Artists"
+     }
+    ],
+    "first-release-date": "1998-11-02",
+    "id": "8e4b9c95-7062-3cf1-8120-cfd66286a555"
+   }
+  },
+  {
+   "packaging": null,
+   "status": "Official",
+   "date": "2007-06-04",
+   "barcode": "886971095128",
+   "quality": "normal",
+   "packaging-id": null,
+   "release-group": {
+    "primary-type": "Album",
+    "releases": [],
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+    "title": "World’s Best Dad: 60 Ultimate Rock Classics",
+    "artist-credit": [
+     {
+      "artist": {
+       "disambiguation": "add compilations to this artist",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "country": null,
+       "sort-name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "type": "Other"
+      },
+      "name": "Various Artists",
+      "joinphrase": ""
+     }
+    ],
+    "first-release-date": "2007-06-04",
+    "id": "37f6f5dd-329c-3598-9d59-e2d7e9188d9f",
+    "secondary-type-ids": [
+     "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+    ],
+    "disambiguation": "",
+    "secondary-types": [
+     "Compilation"
+    ]
+   },
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "disambiguation": "",
+   "release-events": [
+    {
+     "area": {
+      "name": "United Kingdom",
+      "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+      "sort-name": "United Kingdom",
+      "disambiguation": "",
+      "type": null,
+      "iso-3166-1-codes": [
+       "GB"
+      ],
+      "type-id": null
+     },
+     "date": "2007-06-04"
+    }
+   ],
+   "title": "World’s Best Dad: 60 Ultimate Rock Classics",
+   "artist-credit": [
+    {
+     "artist": {
+      "name": "Various Artists",
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "sort-name": "Various Artists",
+      "country": null,
+      "disambiguation": "add compilations to this artist",
+      "type": "Other",
+      "type-id": "ac897045-5043-3294-969b-187360e45d86"
+     },
+     "joinphrase": "",
+     "name": "Various Artists"
+    }
+   ],
+   "country": "GB",
+   "text-representation": {
+    "language": "eng",
+    "script": "Latn"
+   },
+   "id": "a0d548af-7461-4b16-a464-a0b95f9e9c22"
+  },
+  {
+   "packaging": null,
+   "status": "Official",
+   "date": "2009",
+   "barcode": "886972231129",
+   "quality": "normal",
+   "packaging-id": null,
+   "release-group": {
+    "title": "The Power of Love",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Various Artists",
+      "artist": {
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "sort-name": "Various Artists",
+       "country": null,
+       "disambiguation": "add compilations to this artist",
+       "type": "Other",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86"
+      }
+     }
+    ],
+    "first-release-date": "2009",
+    "id": "6f4e4380-40a4-381e-9e8f-c7813e15302f",
+    "secondary-type-ids": [
+     "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+    ],
+    "disambiguation": "",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "primary-type": "Album",
+    "releases": [],
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+   },
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "release-events": [
+    {
+     "date": "2009",
+     "area": {
+      "disambiguation": "",
+      "sort-name": "Europe",
+      "name": "Europe",
+      "id": "89a675c2-3e37-3518-b83c-418bad59a85a",
+      "type-id": null,
+      "type": null,
+      "iso-3166-1-codes": [
+       "XE"
+      ]
+     }
+    }
+   ],
+   "disambiguation": "",
+   "title": "The Power of Love",
+   "artist-credit": [
+    {
+     "artist": {
+      "type": "Other",
+      "type-id": "ac897045-5043-3294-969b-187360e45d86",
+      "name": "Various Artists",
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "sort-name": "Various Artists",
+      "country": null,
+      "disambiguation": "add compilations to this artist"
+     },
+     "name": "Various Artists",
+     "joinphrase": ""
+    }
+   ],
+   "country": "XE",
+   "id": "461d5ad4-09c6-47eb-a436-a67e9016162c",
+   "text-representation": {
+    "language": "eng",
+    "script": "Latn"
+   }
+  },
+  {
+   "release-group": {
+    "primary-type": "Album",
+    "releases": [],
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+    "id": "54f9ad83-eba6-4b51-9a2e-3c44554a1778",
+    "first-release-date": "2010-06-07",
+    "artist-credit": [
+     {
+      "artist": {
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "type": "Other",
+       "disambiguation": "add compilations to this artist",
+       "country": null,
+       "sort-name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists"
+      },
+      "joinphrase": "",
+      "name": "Various Artists"
+     }
+    ],
+    "title": "Haynes DAD: Ultimate Guide to Rock",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "disambiguation": "",
+    "secondary-type-ids": [
+     "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+    ]
+   },
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "disambiguation": "",
+   "release-events": [
+    {
+     "area": {
+      "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+      "name": "United Kingdom",
+      "sort-name": "United Kingdom",
+      "disambiguation": "",
+      "iso-3166-1-codes": [
+       "GB"
+      ],
+      "type": null,
+      "type-id": null
+     },
+     "date": "2010-06-07"
+    }
+   ],
+   "country": "GB",
+   "artist-credit": [
+    {
+     "artist": {
+      "country": null,
+      "sort-name": "Various Artists",
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists",
+      "disambiguation": "add compilations to this artist",
+      "type": "Other",
+      "type-id": "ac897045-5043-3294-969b-187360e45d86"
+     },
+     "name": "Various Artists",
+     "joinphrase": ""
+    }
+   ],
+   "id": "000890a3-4f9f-4875-b9cb-e4bbd28daa00",
+   "text-representation": {
+    "language": "eng",
+    "script": "Latn"
+   },
+   "title": "Haynes DAD: Ultimate Guide to Rock",
+   "date": "2010-06-07",
+   "packaging": "Cardboard/Paper Sleeve",
+   "status": "Official",
+   "barcode": "886977219825",
+   "quality": "normal",
+   "packaging-id": "f7101ce3-0384-39ce-9fde-fbbd0044d35f"
+  },
+  {
+   "date": "2011-11-14",
+   "status": "Official",
+   "packaging": "Jewel Case",
+   "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+   "quality": "normal",
+   "barcode": "886979306424",
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "release-group": {
+    "primary-type": "Album",
+    "releases": [],
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "secondary-type-ids": [
+     "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+    ],
+    "disambiguation": "",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Various Artists",
+      "artist": {
+       "disambiguation": "add compilations to this artist",
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "sort-name": "Various Artists",
+       "country": null,
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "type": "Other"
+      }
+     }
+    ],
+    "id": "7f3fa13e-b819-4949-869f-1cf9595b3d73",
+    "first-release-date": "2011-11-14",
+    "title": "American Anthems II"
+   },
+   "text-representation": {
+    "script": "Latn",
+    "language": "eng"
+   },
+   "id": "1318b8c4-e35b-49b7-80a8-fc24fb9e0c4a",
+   "artist-credit": [
+    {
+     "artist": {
+      "disambiguation": "add compilations to this artist",
+      "country": null,
+      "sort-name": "Various Artists",
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists",
+      "type-id": "ac897045-5043-3294-969b-187360e45d86",
+      "type": "Other"
+     },
+     "joinphrase": "",
+     "name": "Various Artists"
+    }
+   ],
+   "country": "GB",
+   "title": "American Anthems II",
+   "release-events": [
+    {
+     "area": {
+      "sort-name": "United Kingdom",
+      "name": "United Kingdom",
+      "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+      "disambiguation": "",
+      "type": null,
+      "iso-3166-1-codes": [
+       "GB"
+      ],
+      "type-id": null
+     },
+     "date": "2011-11-14"
+    }
+   ],
+   "disambiguation": ""
+  },
+  {
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "release-group": {
+    "releases": [],
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+    "primary-type": "Album",
+    "title": "100 Hits: Power Ballads",
+    "artist-credit": [
+     {
+      "artist": {
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "type": "Other",
+       "disambiguation": "add compilations to this artist",
+       "sort-name": "Various Artists",
+       "country": null,
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists"
+      },
+      "name": "Various Artists",
+      "joinphrase": ""
+     }
+    ],
+    "first-release-date": "2016-05-13",
+    "id": "e8219e60-5110-46da-9216-64b647b3725a",
+    "secondary-type-ids": [
+     "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+    ],
+    "disambiguation": "",
+    "secondary-types": [
+     "Compilation"
+    ]
+   },
+   "title": "100 Hits: Power Ballads",
+   "id": "cfe6c5b3-5a9e-4637-90f2-fba999984dc1",
+   "text-representation": {
+    "language": "eng",
+    "script": "Latn"
+   },
+   "artist-credit": [
+    {
+     "artist": {
+      "type": "Other",
+      "type-id": "ac897045-5043-3294-969b-187360e45d86",
+      "country": null,
+      "sort-name": "Various Artists",
+      "name": "Various Artists",
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "disambiguation": "add compilations to this artist"
+     },
+     "name": "Various Artists",
+     "joinphrase": ""
+    }
+   ],
+   "country": "GB",
+   "release-events": [
+    {
+     "date": "2016-05-13",
+     "area": {
+      "type-id": null,
+      "type": null,
+      "iso-3166-1-codes": [
+       "GB"
+      ],
+      "disambiguation": "",
+      "sort-name": "United Kingdom",
+      "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+      "name": "United Kingdom"
+     }
+    }
+   ],
+   "disambiguation": "",
+   "status": "Official",
+   "packaging": "Gatefold Cover",
+   "date": "2016-05-13",
+   "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+   "quality": "normal",
+   "barcode": "0654378716621"
+  },
+  {
+   "status": "Official",
+   "packaging": "Gatefold Cover",
+   "date": "2017",
+   "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+   "quality": "normal",
+   "barcode": "654378718823",
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "release-group": {
+    "id": "4d4178ae-a07b-4cce-8b32-062dd045262f",
+    "first-release-date": "2017",
+    "artist-credit": [
+     {
+      "name": "Various Artists",
+      "joinphrase": "",
+      "artist": {
+       "type": "Other",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "country": null,
+       "sort-name": "Various Artists",
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "disambiguation": "add compilations to this artist"
+      }
+     }
+    ],
+    "title": "100 Hits: Pop Essentials",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "disambiguation": "",
+    "secondary-type-ids": [
+     "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+    ],
+    "releases": [],
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+    "primary-type": "Album"
+   },
+   "title": "100 Hits: Pop Essentials",
+   "id": "19a1c78d-05ee-4d26-8f14-4b9b5624ce01",
+   "text-representation": {
+    "script": "Latn",
+    "language": "eng"
+   },
+   "artist-credit": [
+    {
+     "artist": {
+      "disambiguation": "add compilations to this artist",
+      "country": null,
+      "sort-name": "Various Artists",
+      "name": "Various Artists",
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "type-id": "ac897045-5043-3294-969b-187360e45d86",
+      "type": "Other"
+     },
+     "name": "Various Artists",
+     "joinphrase": ""
+    }
+   ],
+   "country": "GB",
+   "release-events": [
+    {
+     "date": "2017",
+     "area": {
+      "iso-3166-1-codes": [
+       "GB"
+      ],
+      "type": null,
+      "type-id": null,
+      "name": "United Kingdom",
+      "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+      "sort-name": "United Kingdom",
+      "disambiguation": ""
+     }
+    }
+   ],
+   "disambiguation": ""
+  },
+  {
+   "release-events": [
+    {
+     "area": {
+      "disambiguation": "",
+      "name": "United Kingdom",
+      "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+      "sort-name": "United Kingdom",
+      "type-id": null,
+      "type": null,
+      "iso-3166-1-codes": [
+       "GB"
+      ]
+     },
+     "date": "2017"
+    }
+   ],
+   "disambiguation": "",
+   "title": "100 Hits: The Best Eighties Album",
+   "id": "75891176-a217-43f7-9667-c954dbcdf4e9",
+   "text-representation": {
+    "language": "eng",
+    "script": "Latn"
+   },
+   "artist-credit": [
+    {
+     "artist": {
+      "type-id": "ac897045-5043-3294-969b-187360e45d86",
+      "type": "Other",
+      "disambiguation": "add compilations to this artist",
+      "country": null,
+      "sort-name": "Various Artists",
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     },
+     "name": "Various Artists",
+     "joinphrase": ""
+    }
+   ],
+   "country": "GB",
+   "release-group": {
+    "secondary-types": [
+     "Compilation"
+    ],
+    "secondary-type-ids": [
+     "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+    ],
+    "disambiguation": "",
+    "artist-credit": [
+     {
+      "artist": {
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "type": "Other",
+       "disambiguation": "add compilations to this artist",
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "sort-name": "Various Artists",
+       "country": null
+      },
+      "joinphrase": "",
+      "name": "Various Artists"
+     }
+    ],
+    "first-release-date": "2017",
+    "id": "c0cc2efa-1465-4346-9cb4-fe95aff6c55b",
+    "title": "100 Hits: The Best Eighties Album",
+    "releases": [],
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+    "primary-type": "Album"
+   },
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "quality": "normal",
+   "barcode": "65437872042",
+   "packaging-id": "e724a489-a7e8-30a1-a17c-30dfd6831202",
+   "status": "Official",
+   "packaging": "Gatefold Cover",
+   "date": "2017"
+  },
+  {
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "release-group": {
+    "disambiguation": "",
+    "secondary-type-ids": [
+     "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+    ],
+    "secondary-types": [
+     "Compilation"
+    ],
+    "title": "100 Hits: American Anthems",
+    "id": "d7db26c6-1807-474e-9563-5dc9d81c1bb0",
+    "first-release-date": "2019-02-15",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Various Artists",
+      "artist": {
+       "disambiguation": "add compilations to this artist",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "sort-name": "Various Artists",
+       "country": null,
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "type": "Other"
+      }
+     }
+    ],
+    "releases": [],
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+    "primary-type": "Album"
+   },
+   "title": "100 Hits: American Anthems",
+   "country": "GB",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists",
+      "country": null,
+      "sort-name": "Various Artists",
+      "disambiguation": "add compilations to this artist",
+      "type": "Other",
+      "type-id": "ac897045-5043-3294-969b-187360e45d86"
+     }
+    }
+   ],
+   "text-representation": {
+    "script": "Latn",
+    "language": "eng"
+   },
+   "id": "76d7ae65-3182-4dc0-93e8-e44d7c257ab9",
+   "disambiguation": "",
+   "release-events": [
+    {
+     "area": {
+      "sort-name": "United Kingdom",
+      "name": "United Kingdom",
+      "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+      "disambiguation": "",
+      "iso-3166-1-codes": [
+       "GB"
+      ],
+      "type": null,
+      "type-id": null
+     },
+     "date": "2019-02-15"
+    }
+   ],
+   "packaging": "Jewel Case",
+   "status": "Official",
+   "date": "2019-02-15",
+   "packaging-id": "ec27701a-4a22-37f4-bfac-6616e0f9750a",
+   "barcode": "654378722929",
+   "quality": "normal"
+  },
+  {
+   "date": "2021-06-21",
+   "packaging": "Digipak",
+   "status": "Official",
+   "packaging-id": "8f931351-d2e2-310f-afc6-37b89ddba246",
+   "barcode": "5060664891869",
+   "quality": "normal",
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "release-group": {
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc",
+    "releases": [],
+    "primary-type": "Album",
+    "secondary-types": [
+     "Compilation"
+    ],
+    "disambiguation": "",
+    "secondary-type-ids": [
+     "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+    ],
+    "id": "06abb6f1-c31c-48b9-809a-dd7b218fa6e0",
+    "first-release-date": "2021-06-18",
+    "artist-credit": [
+     {
+      "joinphrase": "",
+      "name": "Various Artists",
+      "artist": {
+       "type": "Other",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "sort-name": "Various Artists",
+       "country": null,
+       "name": "Various Artists",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "disambiguation": "add compilations to this artist"
+      }
+     }
+    ],
+    "title": "80s Rock Down: The Ultimate Rock Anthems"
+   },
+   "country": "GB",
+   "artist-credit": [
+    {
+     "name": "Various Artists",
+     "joinphrase": "",
+     "artist": {
+      "type-id": "ac897045-5043-3294-969b-187360e45d86",
+      "type": "Other",
+      "disambiguation": "add compilations to this artist",
+      "country": null,
+      "sort-name": "Various Artists",
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "name": "Various Artists"
+     }
+    }
+   ],
+   "id": "4d31c668-a435-4258-ad45-4ed94f5cfa2d",
+   "text-representation": {
+    "script": "Latn",
+    "language": "eng"
+   },
+   "title": "80s Rock Down: The Ultimate Rock Anthems",
+   "disambiguation": "",
+   "release-events": [
+    {
+     "date": "2021-06-21",
+     "area": {
+      "disambiguation": "",
+      "sort-name": "United Kingdom",
+      "name": "United Kingdom",
+      "id": "8a754a16-0027-3a29-b6d7-2b40ea0481ed",
+      "type-id": null,
+      "type": null,
+      "iso-3166-1-codes": [
+       "GB"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "disambiguation": "",
+   "id": "f9440fc2-74e4-4b70-bad6-9e93cef51c04",
+   "text-representation": {
+    "script": "Latn",
+    "language": "eng"
+   },
+   "artist-credit": [
+    {
+     "joinphrase": "",
+     "name": "Various Artists",
+     "artist": {
+      "type-id": "ac897045-5043-3294-969b-187360e45d86",
+      "type": "Other",
+      "disambiguation": "add compilations to this artist",
+      "name": "Various Artists",
+      "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+      "sort-name": "Various Artists",
+      "country": null
+     }
+    }
+   ],
+   "title": "The All Time Greatest Rock Songs of the 60s, 70s, 80s & 90s",
+   "release-group": {
+    "secondary-types": [
+     "Compilation"
+    ],
+    "secondary-type-ids": [
+     "dd2a21e1-0c00-3729-a7a0-de60b84eb5d1"
+    ],
+    "disambiguation": "",
+    "artist-credit": [
+     {
+      "artist": {
+       "disambiguation": "add compilations to this artist",
+       "id": "89ad4ac3-39f7-470e-963a-56509c546377",
+       "name": "Various Artists",
+       "country": null,
+       "sort-name": "Various Artists",
+       "type-id": "ac897045-5043-3294-969b-187360e45d86",
+       "type": "Other"
+      },
+      "name": "Various Artists",
+      "joinphrase": ""
+     }
+    ],
+    "first-release-date": "1998-11-02",
+    "id": "8e4b9c95-7062-3cf1-8120-cfd66286a555",
+    "title": "The All Time Greatest Rock Songs of the 60s, 70s, 80s & 90s, Vol 2",
+    "primary-type": "Album",
+    "releases": [],
+    "primary-type-id": "f529b476-6e62-324f-b0aa-1f3e33d313fc"
+   },
+   "status-id": "4e304316-386d-3409-af2e-78857eec5cfe",
+   "quality": "normal",
+   "barcode": null,
+   "packaging-id": null,
+   "status": "Official",
+   "packaging": null
+  }
+ ],
+ "length": 243000
+}
