@@ -1,0 +1,11 @@
+[
+  {
+    "guid": "15c21097-9c39-46b2-8785-ce4c16b1fd27",
+    "name": "Music Video Metadata",
+    "description": "Fills in artist, title and year for music videos from folder and file names (no internet), with optional MusicBrainz and TheAudioDB lookups.",
+    "overview": "Metadata for music videos",
+    "owner": "apellew",
+    "category": "Metadata",
+    "versions": []
+  }
+]
