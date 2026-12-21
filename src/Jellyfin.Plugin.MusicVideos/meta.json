@@ -1,0 +1,15 @@
+{
+  "category": "Metadata",
+  "changelog": "",
+  "description": "Fills in artist, title and year for music videos from folder and file names, with optional MusicBrainz and TheAudioDB lookups.",
+  "guid": "15c21097-9c39-46b2-8785-ce4c16b1fd27",
+  "name": "Music Video Metadata",
+  "overview": "Metadata for music videos",
+  "owner": "apellew",
+  "targetAbi": "12.4.0.0",
+  "timestamp": "2026-12-21T00:00:00.0000000Z",
+  "version": "0.1.0.0",
+  "status": "Active",
+  "autoUpdate": true,
+  "assemblies": [ "Jellyfin.Plugin.MusicVideos.dll" ]
+}

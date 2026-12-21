@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Music Video Metadata</title>
+</head>
+<body>
+    <div id="MusicVideoMetadataConfigPage" data-role="page" class="page type-interior pluginConfigurationPage" data-require="emby-input,emby-button,emby-select,emby-checkbox">
+        <div data-role="content">
+            <div class="content-primary">
+                <form id="MusicVideoMetadataConfigForm">
+                    <div class="sectionTitleContainer flex align-items-center">
+                        <h2 class="sectionTitle">Music Video Metadata</h2>
+                    </div>
+                    <p>Fills in the artist, title and year of music videos. Turn it on under the Music Videos library's
+                        <b>Metadata downloaders</b>. A <code>.nfo</code> file's values always win over what it finds.</p>
+
+                    <div class="selectContainer">
+                        <label class="selectLabel" for="Mode">Mode</label>
+                        <select is="emby-select" id="Mode" name="Mode" class="emby-select-withcolor emby-select">
+                            <option value="Manual">Manual: folder and file names only, no internet</option>
+                            <option value="MusicBrainz">MusicBrainz: names, then MusicBrainz</option>
+                            <option value="MusicBrainzAndTheAudioDb">MusicBrainz + TheAudioDB (your own key)</option>
+                        </select>
+                        <div class="fieldDescription">Manual sends nothing anywhere. The online modes look each video up on
+                            MusicBrainz, at most one request a second, and fill nothing when the match is weak. Use
+                            <b>Identify</b> to pick a match by hand.</div>
+                    </div>
+
+                    <div class="inputContainer">
+                        <label class="inputLabel inputLabelUnfocused" for="TheAudioDbApiKey">TheAudioDB key</label>
+                        <input id="TheAudioDbApiKey" name="TheAudioDbApiKey" type="text" is="emby-input" autocomplete="off" />
+                        <div class="fieldDescription">Needed for the third mode only. No key comes with this plugin: use
+                            TheAudioDB's public test key or your own from
+                            <a is="emby-linkbutton" class="button-link" href="https://www.theaudiodb.com/free_music_api" target="_blank" rel="noopener">TheAudioDB's API page</a>.
+                            Its <a is="emby-linkbutton" class="button-link" href="https://www.theaudiodb.com/docs_terms_of_use.php" target="_blank" rel="noopener">terms of use</a> apply.
+                            It adds a description, the director and video stills (turn on its image fetcher for stills).</div>
+                    </div>
+
+                    <div class="checkboxContainer checkboxContainer-withDescription">
+                        <label class="emby-checkbox-label">
+                            <input id="EnableGenres" name="EnableGenres" type="checkbox" is="emby-checkbox" />
+                            <span>Fill genres from MusicBrainz</span>
+                        </label>
+                        <div class="fieldDescription checkboxFieldDescription">MusicBrainz genres are licensed
+                            <a is="emby-linkbutton" class="button-link" href="https://creativecommons.org/licenses/by-nc-sa/3.0/" target="_blank" rel="noopener">CC BY-NC-SA 3.0</a>
+                            (non-commercial). Turn this off if that doesn't suit your use.</div>
+                    </div>
+
+                    <div class="checkboxContainer checkboxContainer-withDescription">
+                        <label class="emby-checkbox-label">
+                            <input id="EnableAlbum" name="EnableAlbum" type="checkbox" is="emby-checkbox" />
+                            <span>Fill the album</span>
+                        </label>
+                        <div class="fieldDescription checkboxFieldDescription">The earliest official studio album the song is on.</div>
+                    </div>
+
+                    <div class="checkboxContainer checkboxContainer-withDescription">
+                        <label class="emby-checkbox-label">
+                            <input id="SplitAmpersand" name="SplitAmpersand" type="checkbox" is="emby-checkbox" />
+                            <span>Split "&amp;" and "and" in artist folders</span>
+                        </label>
+                        <div class="fieldDescription checkboxFieldDescription">Off by default, because names like
+                            "Simon &amp; Garfunkel" are one act. ", ", "feat.", "vs." and "x" always split.</div>
+                    </div>
+
+                    <div class="checkboxContainer checkboxContainer-withDescription">
+                        <label class="emby-checkbox-label">
+                            <input id="SplitCamelCase" name="SplitCamelCase" type="checkbox" is="emby-checkbox" />
+                            <span>Split run-together titles</span>
+                        </label>
+                        <div class="fieldDescription checkboxFieldDescription">"WalkingOnAir" becomes "Walking On Air".</div>
+                    </div>
+
+                    <div class="inputContainer">
+                        <label class="inputLabel inputLabelUnfocused" for="MatchThreshold">Lowest match score (0–100)</label>
+                        <input id="MatchThreshold" name="MatchThreshold" type="number" is="emby-input" min="50" max="100" />
+                        <div class="fieldDescription">Below this, the online modes fill nothing. 85 is a careful default.</div>
+                    </div>
+
+                    <div>
+                        <button is="emby-button" type="submit" class="raised button-submit block emby-button"><span>Save</span></button>
+                    </div>
+
+                    <h3>Credits</h3>
+                    <p>Online metadata comes from <a is="emby-linkbutton" class="button-link" href="https://musicbrainz.org" target="_blank" rel="noopener">MusicBrainz</a>
+                        (core data CC0; genres CC BY-NC-SA 3.0) and, in the third mode,
+                        <a is="emby-linkbutton" class="button-link" href="https://www.theaudiodb.com" target="_blank" rel="noopener">TheAudioDB</a>.
+                        This plugin is free software under the GPL-3.0:
+                        <a is="emby-linkbutton" class="button-link" href="https://github.com/apellew/jellyfin-plugin-musicvideos" target="_blank" rel="noopener">source and issues</a>.</p>
+                </form>
+            </div>
+        </div>
+        <script type="text/javascript">
+            (function () {
+                var pluginId = '15c21097-9c39-46b2-8785-ce4c16b1fd27';
+                var page = document.querySelector('#MusicVideoMetadataConfigPage');
+                var checks = ['EnableGenres', 'EnableAlbum', 'SplitAmpersand', 'SplitCamelCase'];
+
+                page.addEventListener('pageshow', function () {
+                    Dashboard.showLoadingMsg();
+                    ApiClient.getPluginConfiguration(pluginId).then(function (config) {
+                        page.querySelector('#Mode').value = config.Mode;
+                        page.querySelector('#TheAudioDbApiKey').value = config.TheAudioDbApiKey || '';
+                        page.querySelector('#MatchThreshold').value = config.MatchThreshold;
+                        checks.forEach(function (id) { page.querySelector('#' + id).checked = !!config[id]; });
+                        Dashboard.hideLoadingMsg();
+                    });
+                });
+
+                page.querySelector('#MusicVideoMetadataConfigForm').addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    Dashboard.showLoadingMsg();
+                    ApiClient.getPluginConfiguration(pluginId).then(function (config) {
+                        config.Mode = page.querySelector('#Mode').value;
+                        config.TheAudioDbApiKey = page.querySelector('#TheAudioDbApiKey').value.trim();
+                        var t = parseInt(page.querySelector('#MatchThreshold').value, 10);
+                        config.MatchThreshold = isNaN(t) ? 85 : Math.min(100, Math.max(50, t));
+                        checks.forEach(function (id) { config[id] = page.querySelector('#' + id).checked; });
+                        ApiClient.updatePluginConfiguration(pluginId, config).then(function (result) {
+                            Dashboard.processPluginConfigurationUpdateResult(result);
+                        });
+                    });
+                    return false;
+                });
+            })();
+        </script>
+    </div>
+</body>
+</html>
