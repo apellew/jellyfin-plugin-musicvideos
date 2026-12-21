@@ -85,6 +85,7 @@ public class OrganisePlannerTests
     [Theory]
     [InlineData("AC/DC", "AC-DC")]
     [InlineData("Song: Part 2", "Song - Part 2")]
+    [InlineData("D:Ream", "D-Ream")]
     [InlineData("Why?", "Why")]
     [InlineData("Say \"Hi\"", "Say 'Hi'")]
     [InlineData("...", "_")]

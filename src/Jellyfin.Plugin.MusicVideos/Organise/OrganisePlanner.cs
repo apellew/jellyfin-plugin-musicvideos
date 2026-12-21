@@ -158,15 +158,18 @@ public static class OrganisePlanner
     internal static string SafeName(string name)
     {
         var sb = new StringBuilder(name.Length);
-        foreach (var c in name.Normalize(NormalizationForm.FormC))
+        var text = name.Normalize(NormalizationForm.FormC);
+        for (var i = 0; i < text.Length; i++)
         {
+            var c = text[i];
             switch (c)
             {
                 case '/' or '\\' or '|':
                     sb.Append('-');
                     break;
                 case ':':
-                    sb.Append(" -");
+                    // "Song: Part 2" reads as "Song - Part 2"; "D:Ream" as "D-Ream".
+                    sb.Append(i + 1 < text.Length && text[i + 1] == ' ' ? " -" : "-");
                     break;
                 case '"':
                     sb.Append('\'');
